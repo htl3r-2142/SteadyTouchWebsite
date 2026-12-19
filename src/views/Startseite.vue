@@ -1,6 +1,7 @@
 <script setup>
 import logo from '../assets/logo.svg'
 import FolgtUns from '../components/FolgtUns.vue'
+import SponsorenBanner from '../components/SponsorenBanner.vue'
 import Wettbewerb from '../components/Wettbewerb.vue'
 
 // Fortschritt der Diplomarbeit in Prozent - hier einfach anpassen
@@ -68,6 +69,9 @@ const fortschritt = 64
       </div>
     </div>
   </section>
+
+  <!-- Laufband mit den Sponsorenlogos -->
+  <SponsorenBanner />
 
   <!-- Beitrag über den Wettbewerb, Text und Fotos stehen in data/wettbewerb.js -->
   <Wettbewerb />
